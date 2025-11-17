@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente X-51: La Frontera de la Realidad</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap"
+        rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+    <!-- ==== PANTALLA DE CARGA (ESTRUCTURA FINAL PARA OPCIÓN B) ==== -->
+    <div id="loader">
+        <div class="loader-video-bg">
+            <!-- ¡¡¡PON TU VÍDEO AQUÍ!!! -->
+            <video autoplay muted loop playsinline>
+                <source src="https://cdn.pixabay.com/video/2025/07/02/289001_large.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="loader-content">
+            <div class="loader-logo" data-text="EXPEDIENTE X-51">EXPEDIENTE X-51</div>
+            <div class="loader-status">Iniciando conexión segura...</div>
+            <div class="progress-bar"><div class="progress-bar-inner"></div></div>
+            <div class="loader-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- ¡LAS PUTAS PUERTAS! Separadas y listas para la acción -->
+    <div class="loader-panel" id="loader-top"></div>
+    <div class="loader-panel" id="loader-bottom"></div>
+
+        <div class="video-background">
+            <video autoplay muted loop playsinline id="hero-video">
+                <source src="https://cdn.pixabay.com/video/2023/06/07/166239-834228361_large.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <header id="main-header">
+            <a href="index.html" class="logo-link">
+                <div class="logo">EXPEDIENTE <span>X-51</span></div>
+            </a>
+            <nav>
+                <a href="index.html" class="active">La Historia Oficial</a>
+                <a href="testimonios.html">Testimonios</a>
+                <a href="ingenieria.html">Ingeniería Inversa</a>
+                <a href="galeria.html">Galería</a>
+            </nav>
+        </header>
+
+        <main id="content">
+            <section id="hero-section">
+                <div class="section-content">
+                    <h1 class="reveal-text">ÁREA 51: Estan entre nosotros</h1>
+                    <p class="reveal-text">Décadas de secretos. Tecnología imposible. La respuesta podría no ser de este
+                        mundo.</p>
+                </div>
+                <a href="#info-section" class="scroll-down-arrow"><span></span></a>
+            </section>
+
+            <section id="info-section" class="content-section">
+                <div class="dual-layout">
+                    <div class="dual-column">
+
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Usaf.u2.750pix.jpg/1280px-Usaf.u2.750pix.jpg"
+                            alt="Avión espía U-2">
+                        <h2>La Versión Oficial</h2>
+                        <p>Según el gobierno, una simple base para el desarrollo de aeronaves experimentales como el U-2
+                            y
+                            el F-117. Proyectos secretos de la Guerra Fría cuyos vuelos de prueba explicaban los
+                            extraños
+                            avistamientos en el cielo de Nevada.</p>
+                    </div>
+                    <div class="dual-column">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/c7/The_Calvine_UFO_Photograph.jpg"
+                            alt="El OVNI de Calvine">
+                        <h2>Lo Que No Te Cuentan</h2>
+                        <p>Para muchos, una fachada. El verdadero propósito: estudiar y replicar tecnología
+                            extraterrestre
+                            recuperada de naves estrelladas. Un lugar donde los secretos más grandes de la humanidad se
+                            guardan bajo kilómetros de desierto y secretismo militar.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2025 Expediente 51. Todos los derechos reservados. Material clasificado para uso no comercial.
+        </footer>
+
+        <div id="visitor-counter"></div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>

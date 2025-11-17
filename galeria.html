@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente 51: Galería de Pruebas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="video-background">
+        <!-- ¡RECUERDA PONER TU VÍDEO AQUÍ! -->
+        <video autoplay muted loop playsinline>
+            <source src="https://cdn.pixabay.com/video/2018/01/16/13805-251868048_large.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <header id="main-header">
+        <a href="index.html" class="logo-link"><div class="logo">EXPEDIENTE <span>51</span></div></a>
+        <nav>
+            <a href="index.html">La Historia Oficial</a>
+            <a href="testimonios.html">Testimonios</a>
+            <a href="ingenieria.html">Ingeniería Inversa</a>
+            <a href="galeria.html" class="active">Galería</a>
+        </nav>
+    </header>
+
+    <main id="content">
+        <section class="page-title-section">
+            <div class="page-title-content">
+                <h1>Galería de Pruebas</h1>
+                <p>Imágenes recuperadas. Documentos desclasificados. Fragmentos de lo inexplicable.</p>
+            </div>
+        </section>
+
+        <div class="gallery-wrapper">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-link-src="https://es.wikipedia.org/wiki/C/2023_A3_(Tsuchinshan-ATLAS)">
+                    <img src="https://www.adlerplanetarium.org/wp-content/uploads/stacked_6_c-2023_a3_10.0s_ircut_20241015-192758.jpg" alt="Cometa Tsuchinshan-ATLAS">
+                    <div class="gallery-caption">Cometa Tsuchinshan-ATLAS</div>
+                </div>
+                
+                <div class="gallery-item" data-link-src="https://es.wikipedia.org/wiki/Fotograf%C3%ADa_OVNI_de_Calvine">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/c/c7/The_Calvine_UFO_Photograph.jpg" alt="El OVNI de Calvine, 1990">
+                    <div class="gallery-caption">El OVNI de Calvine (1990)</div>
+                </div>
+    
+                <div class="gallery-item" data-link-src="https://es.wikipedia.org/wiki/Lockheed_U-2">
+                    <img src="https://ichef.bbci.co.uk/ace/ws/640/amz/worldservice/live/assets/images/2013/08/16/130816203012_sp_avionespia_304x171_ap.jpg.webp" alt="Plano desclasificado del avión U-2">
+                    <div class="gallery-caption">Documento U-2 (Área 51)</div>
+                </div>
+    
+                <div class="gallery-item" data-link-src="https://es.wikipedia.org/wiki/Batalla_de_Los_%C3%81ngeles">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Battle_of_Los_Angeles_LATimes.jpg" alt="Batalla de Los Ángeles, 1942">
+                    <div class="gallery-caption">Batalla de Los Ángeles (1942)</div>
+                </div>
+                
+                <div class="gallery-item video-item" data-video-src="https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm/Gimbal_The_First_Official_UAP_Footage_from_the_USG_for_Public_Release.webm.480p.vp9.webm" data-link-src="https://es.wikipedia.org/wiki/Videos_de_ovnis_del_Pent%C3%A1gono">
+                    <img src="https://www.leonarddavid.com/wp-content/uploads/2020/04/NAVY-UFO-3-n.jpg" alt="Miniatura del Video 'GIMBAL'">
+                    <div class="play-icon">▶</div>
+                    <div class="gallery-caption">UAP "GIMBAL" (US Navy)</div>
+                </div>
+    
+                <div class="gallery-item" data-link-src="https://es.wikipedia.org/wiki/Avistamiento_de_ovnis_de_Phoenix">
+                    <img src="https://www.el19digital.com/files/articulos/148579.jpg" alt="Luces de Phoenix, 1997">
+                    <div class="gallery-caption">Luces de Phoenix (1997)</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <video class="lightbox-content" id="lightbox-video" controls autoplay muted></video>
+        <div class="lightbox-footer">
+            <div class="lightbox-caption" id="lightbox-caption-text"></div>
+            <a id="lightbox-link" class="lightbox-link-btn" href="#" target="_blank" rel="noopener noreferrer">Saber Más ↗</a>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente 51: Archivos de Testimonios</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <!-- GSAP es opcional aquí, pero lo mantenemos por consistencia -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="video-background">
+        <!-- ¡RECUERDA PONER TU VÍDEO AQUÍ! -->
+        <video autoplay muted loop playsinline>
+            <source src="https://cdn.pixabay.com/video/2024/09/03/229467_large.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <header id="main-header">
+        <a href="index.html" class="logo-link"><div class="logo">EXPEDIENTE <span>51</span></div></a>
+        <nav>
+            <a href="index.html">La Historia Oficial</a>
+            <a href="testimonios.html" class="active">Testimonios</a>
+            <a href="ingenieria.html">Ingeniería Inversa</a>
+            <a href="galeria.html">Galería</a>
+        </nav>
+    </header>
+
+    <main id="content">
+        <section class="page-title-section">
+            <div class="page-title-content">
+                <h1>Archivos de Testimonios</h1>
+                <p>Voces en la oscuridad. Luces en el cielo. Fragmentos de una verdad oculta.</p>
+            </div>
+        </section>
+
+        <div class="scroller">
+            <ul class="scroller__inner">
+                <li class="card">
+                    <img src="https://images.pexels.com/photos/1169754/pexels-photo-1169754.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Cielo nocturno estrellado">
+                    <div class="card-content">
+                        <h3>Caso Roswell, 1947</h3>
+                        <p>El incidente que lo inició todo. ¿Un globo meteorológico o los restos de una nave extraterrestre? Explora los informes y las declaraciones que dividieron a la opinión pública.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="https://images.pexels.com/photos/73910/mars-mars-rover-space-travel-robot-73910.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Tecnología abstracta">
+                    <div class="card-content">
+                        <h3>El Relato de Bob Lazar</h3>
+                        <p>Un físico afirma haber trabajado en la base S-4, cerca del Área 51, realizando ingeniería inversa en naves alienígenas. Sus polémicas declaraciones describen tecnología más allá de nuestra comprensión.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="https://images.pexels.com/photos/41162/moon-landing-apollo-11-nasa-buzz-aldrin-41162.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Astronauta">
+                    <div class="card-content">
+                        <h3>Comandante David Fravor</h3>
+                        <p>El piloto de la Marina de los EE. UU. que persiguió el famoso OVNI "Tic Tac" en 2004. Un testimonio moderno de un profesional entrenado que desafía toda explicación lógica.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="https://images.pexels.com/photos/586056/pexels-photo-586056.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Bosque oscuro de noche">
+                    <div class="card-content">
+                        <h3>Incidente de Rendlesham</h3>
+                        <p>Conocido como el "Roswell británico", personal militar de la USAF en Reino Unido reportó luces y el aterrizaje de una nave de origen desconocido en el bosque en diciembre de 1980.</p>
+                    </div>
+                </li>
+                <li class="card">
+                    <img src="https://images.pexels.com/photos/1252869/pexels-photo-1252869.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Montañas de noche">
+                    <div class="card-content">
+                        <h3>Las Luces de Phoenix</h3>
+                        <p>Uno de los avistamientos masivos más grandes de la historia. Miles de personas presenciaron una formación de luces en forma de V sobre Arizona en 1997, un evento que aún no tiene explicación oficial.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
